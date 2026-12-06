@@ -1,0 +1,27 @@
+# Secrets and credentials: never commit
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*-openrc
+*openrc.sh
+clouds.yaml
+secure.yaml
+.env
+*.env
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# Ansible
+*.retry
+vault-password*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
